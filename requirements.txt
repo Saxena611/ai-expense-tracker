@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+python-telegram-bot
+langgraph
+langchain-groq
+pytesseract
+Pillow
+gspread
+google-api-python-client
+google-auth
+python-dotenv
+pydantic
+pydantic-settings
+httpx
